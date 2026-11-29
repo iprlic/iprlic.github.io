@@ -104,6 +104,15 @@ sections:
           of the wrong systems, securing AI assistants and agents, vendor due
           diligence and governance. You leave with classified use cases and a
           rollout plan. [See the course outline](/training/ai-regulated-public-sector/).
+      - title: AI Literacy for All Employees (in Croatian)
+        icon: fa-users
+        text: >-
+          **Online, Croatian-language.** New. Short lessons and everyday work
+          scenarios for staff who use ChatGPT, Microsoft Copilot, Gemini or
+          Claude, with an employer report that serves as a record of training
+          under Article 4 of the EU AI Act. Also available as a live workshop.
+          In preparation:
+          [companies can sign up for early access at ainaposlu.hr](https://ainaposlu.hr/).
       - title: AI Strategy for Leaders
         icon: fa-compass
         text: >-

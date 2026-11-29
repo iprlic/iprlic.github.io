@@ -109,6 +109,15 @@ sections:
           sigurnost AI asistenata i agenata, provjera dobavljača i upravljanje.
           Odlazite s razvrstanim slučajevima primjene i planom uvođenja.
           [Pogledajte program tečaja](/hr/edukacija/ai-regulirane-djelatnosti/).
+      - title: AI pismenost za sve zaposlenike
+        icon: fa-users
+        text: >-
+          **Online, na hrvatskom.** Novo. Kratke lekcije i scenariji iz
+          svakodnevnog posla za zaposlenike koji koriste ChatGPT, Microsoft
+          Copilot, Gemini ili Claude, uz izvještaj za poslodavca kao zapis o
+          provedenoj edukaciji prema članku 4. EU Akta o umjetnoj inteligenciji.
+          Može i kao radionica uživo. Program je u pripremi:
+          [prijavite tvrtku za rani pristup na ainaposlu.hr](https://ainaposlu.hr/).
       - title: AI strategija za upravu
         icon: fa-compass
         text: >-

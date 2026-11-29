@@ -83,6 +83,32 @@ sections:
           label: Book an intro call
           url: https://calendly.com/prlic/15min
 
+      - eyebrow: Embedded
+        name: Forward Deployed AI Engineer
+        duration: Monthly, 2–5 days a week
+        price: from €6,500/mo
+        price_min: 6500
+        featured: true
+        summary: >-
+          I join your team as its forward deployed AI engineer: your repositories,
+          your standups, your cloud account. The first agent or workflow goes to
+          production within four to six weeks, then we take the next one. Not staff
+          augmentation: one senior person who owns the outcome and leaves your team
+          able to run it.
+        deliverables:
+          - One production workflow per cycle, measured against your current baseline
+          - Built in your stack and cloud account, under your security controls
+          - Evaluation harness and runbook for every system that goes live
+          - Claude Code conventions, skills and MCP integrations your engineers keep using
+          - Pairing and handover with the people who will own each system
+          - Remote by default, with on-site days when they help (kick-off, workshops)
+        note: >-
+          From €6,500/mo for two days a week. One-month minimum, then rolling with
+          30 days' notice. Prefer a fixed scope? See Proof of Value.
+        action:
+          label: How it works
+          url: /forward-deployed-ai-engineer/
+
       - eyebrow: Before you commit
         name: AI Opportunity Workshop
         duration: Half day
@@ -112,32 +138,6 @@ sections:
           - Running cost measured at real volume, not estimated in a spreadsheet
           - Handover documentation and a working session with the team who will own it
 
-
-      - eyebrow: Embedded
-        name: Forward Deployed AI Engineer
-        duration: Monthly, 2–5 days a week
-        price: from €6,500/mo
-        price_min: 6500
-        featured: true
-        summary: >-
-          I join your team as its forward deployed AI engineer: your repositories,
-          your standups, your cloud account. The first agent or workflow goes to
-          production within four to six weeks, then we take the next one. Not staff
-          augmentation: one senior person who owns the outcome and leaves your team
-          able to run it.
-        deliverables:
-          - One production workflow per cycle, measured against your current baseline
-          - Built in your stack and cloud account, under your security controls
-          - Evaluation harness and runbook for every system that goes live
-          - Claude Code conventions, skills and MCP integrations your engineers keep using
-          - Pairing and handover with the people who will own each system
-          - Remote by default, with on-site days when they help (kick-off, workshops)
-        note: >-
-          From €6,500/mo for two days a week. One-month minimum, then rolling with
-          30 days' notice. Prefer a fixed scope? See Proof of Value.
-        action:
-          label: How it works
-          url: /forward-deployed-ai-engineer/
       - eyebrow: Ongoing
         name: Fractional AI Leadership
         duration: Monthly
@@ -169,7 +169,6 @@ sections:
         action:
           label: See the Claude and AWS courses
           url: /training/
-
   - type: services.html
     section_id: services
     background_style: bg-subtle

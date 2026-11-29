@@ -82,6 +82,33 @@ sections:
           label: Dogovorite uvodni poziv
           url: https://calendly.com/prlic/15min
 
+      - eyebrow: Ugrađen u vaš tim
+        name: AI inženjer u vašem timu (forward deployed)
+        duration: Mjesečno, 2–5 dana tjedno
+        price: od 6.500 €/mj
+        price_min: 6500
+        featured: true
+        summary: >-
+          Ulazim u vaš tim kao AI inženjer koji radi iznutra: u vašim repozitorijima,
+          na vašim sastancima, u vašem cloud računu. Prvi agent ili tijek rada ide u
+          produkciju u četiri do šest tjedana, a zatim prelazimo na sljedeći. Nije
+          ustupanje radne snage: jedna iskusna osoba odgovorna za rezultat, koja vaš
+          tim ostavlja osposobljenim da sustav vodi sam.
+        deliverables:
+          - Jedan tijek rada u produkciji po ciklusu, izmjeren prema trenutačnom stanju
+          - Izgrađeno u vašoj tehnologiji i cloud računu, pod vašim sigurnosnim kontrolama
+          - Okvir za evaluaciju i radne upute za svaki sustav koji ide u rad
+          - Claude Code pravila, skillovi i MCP integracije koje vaši inženjeri nastavljaju koristiti
+          - Rad u paru i primopredaja s ljudima koji preuzimaju sustav
+          - Na daljinu, uz dolazak kod vas kad to pomaže (početak, radionice)
+        note: >-
+          Od 6.500 €/mj za dva dana tjedno. Najmanje mjesec dana, zatim mjesečno
+          uz otkazni rok od 30 dana. Želite fiksni opseg? Pogledajte izradu dokaza
+          vrijednosti.
+        action:
+          label: Kako to izgleda
+          url: /hr/ai-inzenjer-u-timu/
+
       - eyebrow: Prije nego se obvežete
         name: Radionica o AI prilikama
         duration: Pola dana
@@ -111,33 +138,6 @@ sections:
           - Trošak održavanja izmjeren na stvarnom opsegu, a ne procijenjen u tablici
           - Dokumentacija i radni sastanak s timom koji preuzima sustav
 
-
-      - eyebrow: Ugrađen u vaš tim
-        name: AI inženjer u vašem timu (forward deployed)
-        duration: Mjesečno, 2–5 dana tjedno
-        price: od 6.500 €/mj
-        price_min: 6500
-        featured: true
-        summary: >-
-          Ulazim u vaš tim kao AI inženjer koji radi iznutra: u vašim repozitorijima,
-          na vašim sastancima, u vašem cloud računu. Prvi agent ili tijek rada ide u
-          produkciju u četiri do šest tjedana, a zatim prelazimo na sljedeći. Nije
-          ustupanje radne snage: jedna iskusna osoba odgovorna za rezultat, koja vaš
-          tim ostavlja osposobljenim da sustav vodi sam.
-        deliverables:
-          - Jedan tijek rada u produkciji po ciklusu, izmjeren prema trenutačnom stanju
-          - Izgrađeno u vašoj tehnologiji i cloud računu, pod vašim sigurnosnim kontrolama
-          - Okvir za evaluaciju i radne upute za svaki sustav koji ide u rad
-          - Claude Code pravila, skillovi i MCP integracije koje vaši inženjeri nastavljaju koristiti
-          - Rad u paru i primopredaja s ljudima koji preuzimaju sustav
-          - Na daljinu, uz dolazak kod vas kad to pomaže (početak, radionice)
-        note: >-
-          Od 6.500 €/mj za dva dana tjedno. Najmanje mjesec dana, zatim mjesečno
-          uz otkazni rok od 30 dana. Želite fiksni opseg? Pogledajte izradu dokaza
-          vrijednosti.
-        action:
-          label: Kako to izgleda
-          url: /hr/ai-inzenjer-u-timu/
       - eyebrow: Dugoročno
         name: AI vodstvo bez stalnog zaposlenja
         duration: Mjesečno
@@ -169,7 +169,6 @@ sections:
         action:
           label: Pogledajte tečajeve za Claude i AWS
           url: /hr/edukacija/
-
   - type: services.html
     section_id: services
     background_style: bg-subtle
