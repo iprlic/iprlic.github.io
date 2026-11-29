@@ -45,6 +45,7 @@ ICONS = {
     "globe": "solid",
     "compass": "solid",
     "shield-alt": "solid",
+    "search": "solid",
     "github": "brands",
     "linkedin": "brands",
 }

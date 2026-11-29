@@ -41,6 +41,8 @@ This is a Jekyll static site deployed to GitHub Pages at `prlic.io` (CNAME). It 
 | `hr/edukacija/ai-agenti.md` | `/hr/edukacija/ai-agenti/` | hr | `training-build-ai-agents` | Croatian equivalent |
 | `training/ai-regulated-public-sector.md` | `/training/ai-regulated-public-sector/` | en | `training-ai-regulated-public-sector` | Course page: AI in Regulated and Public-Sector Organisations (2 days in-house, not exam-linked; EU AI Act, GDPR, NIS2, classified information, AI security, procurement, governance). Promo only, added 21 Nov 2026: no slides yet, CTA is "Register interest"; remove the "New course" note once the first run is booked. Linked from the `#practical-ai` section |
 | `hr/edukacija/ai-regulirane-djelatnosti.md` | `/hr/edukacija/ai-regulirane-djelatnosti/` | hr | `training-ai-regulated-public-sector` | Croatian equivalent (adds Croatian law: Zakon o provedbi Opće uredbe o zaštiti podataka, Zakon o kibernetičkoj sigurnosti, Zakon o tajnosti podataka levels) |
+| `forward-deployed-ai-engineer.md` | `/forward-deployed-ai-engineer/` | en | `forward-deployed` | Service page: Forward Deployed AI Engineer (embedded in the client's team, monthly, 2–5 days a week, from €6,500/mo for two days a week, first workflow live in 4–6 weeks, remote with occasional on-site days at cost). Linked from the featured FDE card in `#packages` on both home pages. Added 29 Nov 2026 |
+| `hr/ai-inzenjer-u-timu.md` | `/hr/ai-inzenjer-u-timu/` | hr | `forward-deployed` | Croatian equivalent ("AI inženjer u vašem timu"; extra FAQ on working in Croatian) |
 | `privacy.md` | `/privacy/` | en | `privacy` | Privacy notice (GDPR Art. 13: controller, e-mail enquiries, Calendly, Cloudflare Web Analytics, GitHub Pages hosting, Google Fonts, retention, rights, AZOP). Linked from the footer. Update when a processor changes (e.g. if Inter is self-hosted, drop Google Fonts) |
 | `hr/privatnost.md` | `/hr/privatnost/` | hr | `privacy` | Croatian equivalent |
 | `training/claude-mock-exams.html` | `/training/claude-mock-exams/` | - | - | Redirect stub to `https://certdrill.io/exams/` (the old self-hosted practice app was removed); `sitemap: false`, `noindex`, canonical to certdrill.io. Keep it: the URL was public |
@@ -233,7 +235,7 @@ certs:
 
 ## Pricing
 
-Prices are "from €X" anchors, deliberately. They filter unqualified enquiries and signal a productized practice rather than hourly work. Keep them; do not soften to "price on enquiry". Current ladder: Workshop €1,500 · Assessment €10,000 · Proof of Value €30,000 · Fractional €5,000/mo · Training €4,000.
+Prices are "from €X" anchors, deliberately. They filter unqualified enquiries and signal a productized practice rather than hourly work. Keep them; do not soften to "price on enquiry". Current ladder: Workshop €1,500 · Assessment €10,000 · Proof of Value €30,000 · Forward Deployed AI Engineer €6,500/mo (2 days a week, featured card) · Fractional €5,000/mo · Training €4,000.
 
 The assessment's fee-credit offer (credited in full against a build booked within 90 days) is the mechanism that converts assessments into builds. Keep it prominent.
 
