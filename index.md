@@ -23,8 +23,8 @@ header:
   text: >-
     I help leadership teams work out which AI use cases are actually worth
     funding, then build the first one, on infrastructure that holds up under
-    audit. Twenty years of cloud architecture, with the same person writing the
-    roadmap and the code.
+    audit. Twenty years building software, ten of them on AWS, with the same
+    person writing the roadmap and the code.
   action:
     label: See What You Get
     url: '#packages'
@@ -32,6 +32,7 @@ header:
     - Assessment · 2–3 weeks · from €10,000
     - Fee credited against the build
     - Your cloud account, EU region
+    - Embedded engineer · from €6,500/mo
 
 sections:
   - type: clients.html
@@ -191,12 +192,14 @@ sections:
           vision workloads. I handle architecture, risk planning, FinOps (rightsizing,
           reserved instances, cost dashboards), and delivery.
         icon: fa-cloud-upload-alt
-      - title: DevOps as a Service
+      - title: DevOps and Platform Engineering
         text: >-
           Infrastructure as code with Terraform and Ansible, containers with Docker and
-          Kubernetes, monitoring with Datadog and Prometheus. Security covered: AWS WAF,
-          Shield, IAM, and Secrets Manager. CI/CD across GitLab, GitHub Actions, BitBucket,
-          and Azure DevOps. For teams that need DevOps capacity without a full-time hire.
+          Kubernetes, monitoring with Datadog and Prometheus, and security with AWS WAF,
+          Shield, IAM and Secrets Manager. CI/CD across GitLab, GitHub Actions, Bitbucket
+          and Azure DevOps, plus agentic tooling for engineering teams: Claude Code
+          conventions, skills and MCP integrations. For teams that need platform capacity
+          without a full-time hire.
         icon: fa-cogs
       - title: Serverless Architecture
         text: >-
@@ -330,9 +333,10 @@ sections:
         url: https://www.toptal.com/resume/ivan-prlic
       - text: EU Entity, EU Invoicing
     text: >-
-      I'm Ivan Prlić, founder of Prlić Consulting. Twenty years in cloud
-      architecture, most recently building AI systems that had to survive a
-      compliance review before they were allowed anywhere near production.
+      I'm Ivan Prlić, founder of Prlić Consulting. Twenty years building
+      software, ten of them on AWS, most recently AI systems that had to survive
+      a compliance review before they were allowed anywhere near production.
+      Most recent talk: [private Claude deployment at kAI? by Voogle 2026](/talks/).
 
 
       You deal with me directly throughout. The person on the scoping call is the

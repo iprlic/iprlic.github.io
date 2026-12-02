@@ -31,6 +31,7 @@ header:
     - Procjena · 2–3 tjedna · od 10.000 €
     - Naknada se odbija od izrade
     - Domaća tvrtka · rad na hrvatskom
+    - AI inženjer u timu · od 6.500 €/mj
 
 sections:
   - type: clients.html
@@ -191,12 +192,14 @@ sections:
           računalnog vida. Pokrivam arhitekturu, procjenu rizika, FinOps
           (dimenzioniranje, rezervirane instance, nadzor troškova) i samu isporuku.
         icon: fa-cloud-upload-alt
-      - title: DevOps kao usluga
+      - title: DevOps i platform engineering
         text: >-
           Infrastruktura kao kod uz Terraform i Ansible, kontejneri uz Docker i
-          Kubernetes, nadzor uz Datadog i Prometheus. Sigurnost je pokrivena: AWS WAF,
-          Shield, IAM i Secrets Manager. CI/CD na GitLabu, GitHub Actionsima, BitBucketu
-          i Azure DevOpsu. Za timove kojima treba DevOps, ali ne i još jedan zaposlenik.
+          Kubernetes, nadzor uz Datadog i Prometheus, sigurnost uz AWS WAF, Shield, IAM
+          i Secrets Manager. CI/CD na GitLabu, GitHub Actionsima, Bitbucketu i Azure
+          DevOpsu, uz agentne alate za razvojne timove: Claude Code pravila, skillove i
+          MCP integracije. Za timove kojima treba kapacitet za platformu, ali ne i još
+          jedan zaposlenik.
         icon: fa-cogs
       - title: Serverless arhitektura
         text: >-
@@ -329,9 +332,10 @@ sections:
         url: https://www.toptal.com/resume/ivan-prlic
       - text: Domaća tvrtka, računi u eurima
     text: >-
-      Ivan Prlić, osnivač Prlić Consultinga. Dvadeset godina u cloud arhitekturi,
-      zadnjih nekoliko na AI sustavima koji su morali proći provjeru usklađenosti
-      prije nego što su uopće smjeli u produkciju.
+      Ivan Prlić, osnivač Prlić Consultinga. Dvadeset godina u razvoju softvera,
+      od toga deset na AWS-u, zadnjih nekoliko na AI sustavima koji su morali proći
+      provjeru usklađenosti prije nego što su uopće smjeli u produkciju.
+      Zadnje predavanje: [privatni Claude na kAI? by Voogle 2026](/hr/predavanja/).
 
 
       Cijelo vrijeme radite izravno sa mnom. Isti čovjek s kojim razgovarate na
