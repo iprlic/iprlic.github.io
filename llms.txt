@@ -45,6 +45,7 @@ Anthropic updates the CCAO-F, CCDV-F and CCAR-P exam content on 7 December 2026;
 ## AI advisory and cloud architecture
 
 - [Packages and prices](https://prlic.io/#packages): AI Opportunity Workshop (half day, from EUR 1,500); AI Readiness & Opportunity Assessment (2 to 3 weeks, from EUR 10,000, fee credited against a build); Proof of Value Build (6 to 8 weeks, from EUR 30,000); Forward Deployed AI Engineer, embedded in the client's team (monthly, 2 to 5 days a week, from EUR 6,500 per month for two days a week, first workflow in production in 4 to 6 weeks; https://prlic.io/forward-deployed-ai-engineer/); Fractional AI Leadership (from EUR 5,000 per month); Team Training (1 to 2 days, from EUR 4,000).
+- [Post-Quantum Cryptography Readiness for AWS](https://prlic.io/post-quantum-aws/): finds where an AWS environment still depends on RSA and elliptic-curve cryptography and plans the move to the NIST post-quantum standards (FIPS 203, 204, 205), using what AWS already supports (hybrid ML-KEM TLS on KMS, ACM and Secrets Manager endpoints; ML-DSA and ML-KEM keys in AWS KMS). Readiness review (1 to 2 days, from EUR 1,500), readiness assessment (1 to 2 weeks, from EUR 5,000), migration (from 2 to 4 weeks, from EUR 12,000). Croatian: https://prlic.io/hr/post-kvantna-kriptografija-aws/
 
 ## Contact
 

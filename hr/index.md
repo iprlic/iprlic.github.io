@@ -201,13 +201,13 @@ sections:
           MCP integracije. Za timove kojima treba kapacitet za platformu, ali ne i još
           jedan zaposlenik.
         icon: fa-cogs
-      - title: Serverless arhitektura
+      - title: Post-kvantna spremnost na AWS-u
         text: >-
-          Serverless sustavi uz AWS Lambdu, API Gateway, Step Functions i Serverless
-          Framework, od arhitekture do izvedbe. Gradio sam pozadinske sustave za startup
-          u zdravstvu (poslije ga je preuzeo Carbon Health), platformu za kartice
-          vjernosti i sustav za podršku u parničnim postupcima.
-        icon: fa-code
+          Pronalazim gdje vaše AWS okruženje još ovisi o RSA i eliptičkim krivuljama,
+          koristim ono što AWS već podržava (hibridni ML-KEM TLS, ML-DSA ključevi u
+          KMS-u) i planiram prelazak na NIST-ove post-kvantne standarde. Pregledi
+          fiksne cijene od 1.500 €. [Više](/hr/post-kvantna-kriptografija-aws/)
+        icon: fa-lock
 
   - type: case-studies.html
     section_id: work

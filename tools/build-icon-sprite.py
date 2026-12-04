@@ -47,6 +47,11 @@ ICONS = {
     "shield-alt": "solid",
     "search": "solid",
     "users": "solid",
+    "lock": "solid",
+    "key": "solid",
+    "certificate": "solid",
+    "network-wired": "solid",
+    "file-signature": "solid",
     "github": "brands",
     "linkedin": "brands",
 }

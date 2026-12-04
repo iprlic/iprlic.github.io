@@ -201,13 +201,13 @@ sections:
           conventions, skills and MCP integrations. For teams that need platform capacity
           without a full-time hire.
         icon: fa-cogs
-      - title: Serverless Architecture
+      - title: Post-Quantum Readiness on AWS
         text: >-
-          Serverless system design and implementation using AWS Lambda, API Gateway,
-          Step Functions, and the Serverless Framework. I have built serverless backends
-          for a healthcare startup (acquired by Carbon Health), a loyalty card platform,
-          and a litigation support system.
-        icon: fa-code
+          Find where your AWS environment still relies on RSA and elliptic-curve
+          cryptography, use what AWS already supports (hybrid ML-KEM TLS, ML-DSA keys
+          in KMS) and plan the move to NIST's post-quantum standards. Fixed-price
+          reviews from €1,500. [Read more](/post-quantum-aws/)
+        icon: fa-lock
 
   - type: case-studies.html
     section_id: work
