@@ -346,7 +346,7 @@ sections:
 
       Prlić Consulting d.o.o. is registered in Zagreb, Croatia. I work remotely
       across EU and US timezones and travel only to deliver on-site training.
-    tech: "Anthropic Claude · Amazon Bedrock · SageMaker · Vertex AI · Azure OpenAI · AWS · GCP · Azure · Kubernetes · Terraform"
+    tech: "Anthropic Claude · Amazon Bedrock · OpenAI · SageMaker · Vertex AI · Azure OpenAI · AWS · GCP · Azure · Kubernetes · Terraform"
     languages: "English (C2, Cambridge Certified) · Croatian (Native)"
     certs_title: Certified
     certs:
@@ -359,6 +359,7 @@ sections:
       - name: Claude Certified Developer – Pro
         url: https://www.credly.com/badges/83437682-4e6e-4d3e-a8ea-eb974d3f6608
       - name: AWS AI Business Strategist
+        url: https://www.credly.com/badges/62f06619-579a-4900-8513-5a4b7bc7cf77
       - name: AWS ML – Specialty
         url: https://www.credly.com/badges/cfc09e60-e068-4529-be07-641bfc1c7465
       - name: AWS Security – Specialty
