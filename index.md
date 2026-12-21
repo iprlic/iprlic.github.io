@@ -357,7 +357,7 @@ sections:
       - name: Claude Certified Architect – Pro
         url: https://www.credly.com/badges/9bce828a-a63e-4656-bc80-3883ec84e85d
       - name: Claude Certified Developer – Pro
-        url: https://www.credly.com/badges/83437682-4e6e-4d3e-a8ea-eb974d3f6608
+        url: https://www.credly.com/badges/03f25cd3-881f-4e67-a219-ca1fd7ccbdcb
       - name: AWS AI Business Strategist
         url: https://www.credly.com/badges/62f06619-579a-4900-8513-5a4b7bc7cf77
       - name: AWS ML – Specialty
