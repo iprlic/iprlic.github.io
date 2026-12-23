@@ -369,13 +369,13 @@ sections:
       - name: AWS DevOps Engineer – Pro
         url: https://www.credly.com/badges/cd04983d-c963-4444-9f9f-2ae1eea48a8e
       - name: GCP Cloud Architect
-        url: https://www.credly.com/badges/53d187e0-8e95-4faf-8a90-2c27e722358f
+        url: https://www.credly.com/badges/7bc57df0-240e-4578-b27a-f253b094b82d
       - name: GCP ML Engineer
         url: https://www.credly.com/badges/1eb8dfb3-6f99-4b88-bc1a-f8c6e2bbd713
       - name: GCP Data Engineer
-        url: https://www.credly.com/badges/857eeecc-62b7-4fdf-ba26-cb4a1290e1af
+        url: https://www.credly.com/badges/db131afb-f95b-42fe-99be-dad2e28058a1
       - name: GCP DevOps Engineer
-        url: https://www.credly.com/badges/07939388-bea1-4528-84f3-8f69244a7d4a
+        url: https://www.credly.com/badges/3fa939db-fdb7-4a41-ac0e-35ef9869a365
       - name: Azure Solutions Architect Expert
         url: https://learn.microsoft.com/en-us/users/ivanprli-9878/credentials/52c2b88eac40c8b9
       - name: Azure DevOps Engineer Expert
@@ -385,7 +385,7 @@ sections:
       - name: PMP
         url: https://www.credly.com/badges/83b699c7-d3c0-42e7-9b2b-e32b6b3247c3
       - name: CKA
-        url: https://www.credly.com/badges/27198888-44fd-4ae7-942b-de89f7f01feb
+        url: https://www.credly.com/badges/6ee5df22-4b02-44b5-ac89-cada69cf2571
       - name: Google Cloud Champion Innovator
 
   # Every answer is sourced from Ivan's CV and existing engagements. The five
