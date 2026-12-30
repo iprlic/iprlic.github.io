@@ -25,7 +25,7 @@ Each course is delivered live, online in half-day blocks or on site anywhere in 
 - [Claude certification program changes](https://prlic.io/training/claude-certification-changes/): dated log of changes to Anthropic's Claude certification program with sources: new Developer – Professional exam (CCDV-P, November 2026), Pearson single sign-on and checkout (12 November 2026), new exam content for CCAO-F, CCDV-F and CCAR-P (7 December 2026), discount and validity changes. Last checked 20 November 2026. Croatian: [Promjene u Claude certifikacijama](https://prlic.io/hr/edukacija/claude-certifikacije-promjene/).
 - [Practice questions: CertDrill](https://certdrill.io/): Ivan's practice platform for all five Claude exams (CCAO-F, CCDV-F, CCAR-F, CCDV-P, CCAR-P), with a free practice set per exam and a full practice bank on the paid plan. Run by Prlić Consulting.
 
-Anthropic updates the CCAO-F, CCDV-F and CCAR-P exam content on 7 December 2026; those courses are reviewed against the new exam guides before any delivery after that date.
+The current CCAO-F, CCDV-F and CCAR-P exam guides (version 1.1) have applied since 7 December 2026; those courses are reviewed against them before each delivery.
 
 ## Practical AI courses (not tied to an exam)
 

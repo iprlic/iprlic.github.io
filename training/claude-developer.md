@@ -15,7 +15,7 @@ title: Claude Certified Developer Exam Prep Course (CCDV-F)
 description: >-
   Two-day hands-on Claude course for developers: Claude API, prompts, tools and MCP, agents, Claude Code, security and evals. Prepares for CCDV-F.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 2
@@ -156,8 +156,8 @@ sections:
           - Multiple-choice and multiple-response questions, scaled score from 100 to 1,000
           - The certification is valid for 12 months
     note: >-
-      Anthropic updates the CCDV-F exam content on 7 December 2026. The course
-      is reviewed against the new exam guide before any delivery after that date.
+      The current CCDV-F exam guide (version 1.1) has applied since 7 December
+      2026. The course is reviewed against it before each delivery.
 
   - type: faq.html
     section_id: faq

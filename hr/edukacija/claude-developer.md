@@ -15,7 +15,7 @@ title: Tečaj za ispit Claude Certified Developer (CCDV-F)
 description: >-
   Dvodnevni praktični tečaj za programere: Claude API, upute, alati i MCP, agenti, Claude Code, sigurnost i evaluacija. Priprema za ispit CCDV-F.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 2
@@ -158,8 +158,8 @@ sections:
           - Pitanja s jednim ili više točnih odgovora, skalirani rezultat od 100 do 1.000
           - Certifikat vrijedi 12 mjeseci
     note: >-
-      Anthropic mijenja sadržaj ispita CCDV-F 7. prosinca 2026. Prije svakog
-      tečaja nakon tog datuma program se usklađuje s novim vodičem za ispit.
+      Aktualni vodič za ispit CCDV-F (verzija 1.1) vrijedi od 7. prosinca 2026.
+      Program se s njim usklađuje prije svake izvedbe.
 
   - type: faq.html
     section_id: faq

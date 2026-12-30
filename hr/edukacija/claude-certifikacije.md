@@ -29,7 +29,7 @@ header:
     url: '#compare'
   proof:
     - Provjereno prema službenim vodičima za ispite
-    - Ažurirano 18. studenoga 2026.
+    - Ažurirano 30. prosinca 2026.
     - Neovisan vodič, nije povezan s Anthropicom
 
 sections:
@@ -109,11 +109,11 @@ sections:
           - "Agentska arhitektura i orkestracija 27 %<br>Konfiguracija Claude Codea i tijekovi rada 20 %<br>Prompt engineering i strukturirani izlaz 20 %<br>Dizajn alata i MCP integracija 18 %<br>Upravljanje kontekstom i pouzdanost 15 %"
           - "Produkcijska integracija, pouzdanost i utemeljenje na znanju 20 %<br>Napredna agentska arhitektura i orkestracija 17 %<br>Opservabilnost i nadzor produkcije 12 %<br>Evaluacija i osiguranje kvalitete 12 %<br>te četiri domene od 8 do 11 %: zaštitne mjere i sigurnost u produkciji, otklanjanje grešaka i incidenti, upravljanje flotom agenata u razvoju softvera, troškovi i latencija"
           - "Integracija 21 %<br>Dizajn rješenja i arhitektura 18 %<br>Evaluacija, testiranje i optimizacija 17 %<br>Upravljanje, sigurnost i rizici 16 %<br>te tri domene od 7 do 13 %: modeli, upute i kontekst; produktivnost razvoja; komunikacija s dionicima i životni ciklus"
-      - label: Što se mijenja 7. prosinca 2026.
+      - label: Što se promijenilo 7. prosinca 2026.
         cells:
           - "Novi vodič za ispit: 70 pitanja umjesto 60, a sedam domena spojeno je u šest s izmijenjenim ciljevima (udjeli gore su iz novog vodiča)"
           - "Novi vodič za ispit: 70 pitanja umjesto 53; istih osam domena s novim udjelima (aplikacije i integracija padaju s 33 % na 20 %, Claude Code i evaluacija dobivaju na težini)"
-          - Novi vodič nije najavljen; vrijedi postojeći
+          - Bez promjene; i dalje vrijedi postojeći vodič
           - Novi ispit, prvi vodič objavljen u studenome 2026.
           - "Novi vodič za ispit: 70 pitanja umjesto 63; istih sedam domena s novim udjelima (integracija i upravljanje rastu, komunikacija s dionicima pada s 14 % na 7 %)"
       - label: Tečaj za pripremu
@@ -214,15 +214,15 @@ sections:
           Developer – Foundations prije Developer – Professional te Architect –
           Foundations prije Architect – Professional.
 
-      - q: Što se mijenja 7. prosinca 2026.?
+      - q: Što se promijenilo 7. prosinca 2026.?
         a: >-
-          Novi vodiči stupaju na snagu za Associate – Foundations, Developer –
-          Foundations i Architect – Professional. Svaki od tih ispita prelazi na
+          Novi vodiči stupili su na snagu za Associate – Foundations, Developer –
+          Foundations i Architect – Professional. Svaki od tih ispita sada ima
           70 pitanja, od kojih se 60 boduje, i dalje u 120 minuta. Domene za
           Associate spojene su iz sedam u šest; Developer – Foundations i
-          Architect – Professional zadržavaju domene s novim udjelima. Architect
-          – Foundations se ne mijenja. Svoje tečajeve usklađujem s novim
-          vodičima prije svakog održavanja nakon tog datuma.
+          Architect – Professional zadržali su domene s novim udjelima. Architect
+          – Foundations nije se mijenjao. Svoje tečajeve usklađujem s
+          aktualnim vodičima prije svake izvedbe.
           Detalje po domenama donosi
           [pregled promjena](/hr/edukacija/claude-certifikacije-promjene/).
 

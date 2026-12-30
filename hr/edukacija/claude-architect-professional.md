@@ -15,7 +15,7 @@ title: Tečaj za ispit Claude Certified Architect Professional (CCAR-P)
 description: >-
   Trodnevni tečaj za iskusne arhitekte: dizajn rješenja, RAG, MCP i identitet, evaluacija, upravljanje i osposobljavanje tima. Priprema za CCAR-P.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 4
@@ -157,8 +157,8 @@ sections:
           - Pitanja s jednim ili više točnih odgovora, skalirani rezultat od 100 do 1.000
           - Certifikat vrijedi 12 mjeseci
     note: >-
-      Anthropic mijenja sadržaj ispita CCAR-P 7. prosinca 2026. Prije svakog
-      tečaja nakon tog datuma program se usklađuje s novim vodičem za ispit.
+      Aktualni vodič za ispit CCAR-P (verzija 1.1) vrijedi od 7. prosinca 2026.
+      Program se s njim usklađuje prije svake izvedbe.
 
   - type: faq.html
     section_id: faq

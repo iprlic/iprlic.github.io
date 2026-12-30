@@ -13,12 +13,12 @@ image:
 locale: en_US
 title: "Which Claude Certification Should I Take? All Five Compared"
 description: >-
-  The five Claude certifications compared: audience, level, exam length, items, price, domains and the 7 December 2026 changes, with prep courses.
+  The five Claude certifications compared: audience, level, exam length, items, price, domains and what changed on 7 December 2026, with prep courses.
 
 header:
   compact: true
   title: Which Claude certification should I take?
-  subtitle: All five Claude certifications compared, including the 7 December 2026 changes
+  subtitle: All five Claude certifications compared, including what changed on 7 December 2026
   text: >-
     Anthropic now offers five Claude certifications: one for business users,
     two for developers and two for architects. The table below compares them
@@ -29,7 +29,7 @@ header:
     url: '#compare'
   proof:
     - Checked against the official exam guides
-    - Updated 18 November 2026
+    - Updated 30 December 2026
     - Independent guide, not affiliated with Anthropic
 
 sections:
@@ -110,11 +110,11 @@ sections:
           - "Agentic architecture and orchestration 27%<br>Claude Code configuration and workflows 20%<br>Prompt engineering and structured output 20%<br>Tool design and MCP integration 18%<br>Context management and reliability 15%"
           - "Production integration, reliability and knowledge grounding 20%<br>Advanced agent architecture and orchestration 17%<br>Observability and production monitoring 12%<br>Evaluation engineering and quality assurance 12%<br>plus four domains at 8 to 11%: runtime guardrails and security, debugging and incident response, agent fleet operations for software delivery, cost and latency"
           - "Integration 21%<br>Solution design and architecture 18%<br>Evaluation, testing and optimization 17%<br>Governance, safety and risk management 16%<br>plus three domains at 7 to 13%: models, prompting and context; developer productivity; stakeholder communication and lifecycle"
-      - label: What changes on 7 December 2026
+      - label: What changed on 7 December 2026
         cells:
           - "New exam guide: 70 items instead of 60, and the seven domains are regrouped into six with revised objectives (weights above are from the new guide)"
           - "New exam guide: 70 items instead of 53; same eight domains, rebalanced (Applications and integration drops from 33% to 20%; Claude Code and evals gain weight)"
-          - No new guide announced; the current guide stays in force
+          - No change; the existing guide stayed in force
           - New exam, first guide published in November 2026
           - "New exam guide: 70 items instead of 63; same seven domains, reweighted (Integration and governance up, stakeholder communication down from 14% to 7%)"
       - label: Prep course
@@ -133,7 +133,7 @@ sections:
           - "[Free set](https://certdrill.io/exams/ccar-p/free/)"
     note: >-
       Sources: the official Anthropic exam guides for each certification,
-      including the guides for CCAO-F, CCDV-F and CCAR-P that take effect on
+      including the guides for CCAO-F, CCDV-F and CCAR-P in force since
       7 December 2026, and Anthropic's
       [certification eligibility page](https://anthropic-partners.skilljar.com/page/certification-eligibility).
       Where 70 items are listed, 10 are unscored and not identified. Fees are
@@ -215,15 +215,15 @@ sections:
           recommends Developer – Foundations before Developer – Professional,
           and Architect – Foundations before Architect – Professional.
 
-      - q: What changes on 7 December 2026?
+      - q: What changed on 7 December 2026?
         a: >-
-          New exam guides take effect for Associate – Foundations, Developer –
-          Foundations and Architect – Professional. Each exam moves to 70
+          New exam guides took effect for Associate – Foundations, Developer –
+          Foundations and Architect – Professional. Each exam moved to 70
           items, of which 60 are scored, still in 120 minutes. The Associate
-          domains are regrouped from seven into six; Developer – Foundations
-          and Architect – Professional keep their domains with new weights.
-          Architect – Foundations is unchanged. My prep courses are reviewed
-          against the new guides before any delivery after that date. The
+          domains were regrouped from seven into six; Developer – Foundations
+          and Architect – Professional kept their domains with new weights.
+          Architect – Foundations did not change. My prep courses are reviewed
+          against the current guides before each delivery. The
           [program changes log](/training/claude-certification-changes/) has
           the domain-by-domain detail.
 

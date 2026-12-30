@@ -3,7 +3,7 @@ layout: home
 permalink: /training/claude-certification-changes/
 lang: en
 ref: training-claude-certification-changes
-last_updated: 2026-11-20
+last_updated: 2026-12-30
 sticky_cta:
   label: Book a call
   url: https://calendly.com/prlic/15min
@@ -61,10 +61,9 @@ sections:
     columns:
       - title: Preparing for an exam
         text: >-
-          Download the exam guide that will be in force on your exam date and
-          study from that, not from older notes. If you are sitting CCAO-F,
-          CCDV-F or CCAR-P, check whether your date falls before or after
-          7 December 2026. Then test yourself with the
+          Download the current exam guide and study from that, not from older
+          notes. For CCAO-F, CCDV-F and CCAR-P that is version 1.1, in force
+          since 7 December 2026. Then test yourself with the
           [free practice questions on CertDrill](https://certdrill.io/exams/), its
           [guide to the 7 December changes](https://certdrill.io/guides/december-2026-changes/) and the
           [Claude concepts that get mixed up](/training/claude-confusions/).
@@ -82,13 +81,13 @@ sections:
     background_style: bg-subtle
     title: Questions about the program changes
     items:
-      - q: What changes in the Claude exams on 7 December 2026?
+      - q: What changed in the Claude exams on 7 December 2026?
         a: >-
           Associate – Foundations, Developer – Foundations and Architect –
-          Professional get new exam guides (version 1.1). Each exam moves to
+          Professional got new exam guides (version 1.1). Each exam moved to
           70 items, of which 60 are scored, still in 120 minutes. The
-          Associate domains are regrouped from seven into six; the other two
-          keep their domains with new weights. Architect – Foundations does
+          Associate domains were regrouped from seven into six; the other two
+          kept their domains with new weights. Architect – Foundations did
           not change.
 
       - q: Where do I pay for a Claude certification exam now?

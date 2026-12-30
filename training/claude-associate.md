@@ -15,7 +15,7 @@ title: Claude Certified Associate Exam Prep Course (CCAO-F)
 description: >-
   One-day Claude course for business teams, no coding: prompting, checking output, workflows and safe use. Prepares for the CCAO-F exam.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 1
@@ -152,8 +152,8 @@ sections:
           - Multiple-choice and multiple-response questions, scaled score from 100 to 1,000
           - The certification is valid for 12 months
     note: >-
-      Anthropic updates the CCAO-F exam content on 7 December 2026. The course
-      is reviewed against the new exam guide before any delivery after that date.
+      The current CCAO-F exam guide (version 1.1) has applied since 7 December
+      2026. The course is reviewed against it before each delivery.
 
   - type: faq.html
     section_id: faq

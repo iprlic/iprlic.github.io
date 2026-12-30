@@ -15,7 +15,7 @@ title: Tečaj za ispit Claude Certified Associate (CCAO-F)
 description: >-
   Jednodnevni tečaj za Claude za poslovne timove, bez programiranja: upute, provjera rezultata, tijekovi rada i sigurna upotreba. Priprema za CCAO-F.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 1
@@ -153,8 +153,8 @@ sections:
           - Pitanja s jednim ili više točnih odgovora, skalirani rezultat od 100 do 1.000
           - Certifikat vrijedi 12 mjeseci
     note: >-
-      Anthropic mijenja sadržaj ispita CCAO-F 7. prosinca 2026. Prije svakog
-      tečaja nakon tog datuma program se usklađuje s novim vodičem za ispit.
+      Aktualni vodič za ispit CCAO-F (verzija 1.1) vrijedi od 7. prosinca 2026.
+      Program se s njim usklađuje prije svake izvedbe.
 
   - type: faq.html
     section_id: faq

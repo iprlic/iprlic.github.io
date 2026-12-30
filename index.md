@@ -325,7 +325,7 @@ sections:
     section_id: who
     photo: assets/img/members/headshot_zoomed.webp
     title: One person. No handover to juniors.
-    availability: Taking new engagements
+    availability: Taking advisory and training engagements
     badges:
       - text: AWS Authorized Instructor
       - text: AWS, Google Cloud, Azure & Claude Certified
@@ -364,6 +364,8 @@ sections:
         url: https://www.credly.com/badges/cfc09e60-e068-4529-be07-641bfc1c7465
       - name: AWS Security – Specialty
         url: https://www.credly.com/badges/a6a30fce-eb82-42b7-9b99-9cb2953a21f8
+      - name: AWS Advanced Networking – Specialty
+        url: https://www.credly.com/badges/7b170ebd-de90-4e2e-ba97-88e842e4c9aa
       - name: AWS Solutions Architect – Pro
         url: https://www.credly.com/badges/df4f87b6-f80b-4df1-bc5f-321432d3749e
       - name: AWS DevOps Engineer – Pro
@@ -380,7 +382,7 @@ sections:
         url: https://learn.microsoft.com/en-us/users/ivanprli-9878/credentials/52c2b88eac40c8b9
       - name: Azure DevOps Engineer Expert
         url: https://learn.microsoft.com/en-us/users/ivanprli-9878/credentials/7b0110cf22902d3b
-      - name: Azure AI Engineer Associate
+      - name: Azure Developer Associate
         url: https://learn.microsoft.com/en-us/users/ivanprli-9878/credentials/3f82b44ab38fd66a
       - name: PMP
         url: https://www.credly.com/badges/83b699c7-d3c0-42e7-9b2b-e32b6b3247c3

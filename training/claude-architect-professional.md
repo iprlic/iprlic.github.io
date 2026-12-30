@@ -15,7 +15,7 @@ title: Claude Certified Architect Professional Exam Prep Course (CCAR-P)
 description: >-
   Three-day course for senior architects: solution design, RAG, MCP and identity, evals, governance and team enablement on Claude. Prepares for CCAR-P.
 
-last_updated: 2026-11-25
+last_updated: 2026-12-30
 # Course JSON-LD (_includes/course-schema.html); price_from only where the price is published.
 course:
   order: 4
@@ -156,8 +156,8 @@ sections:
           - Multiple-choice and multiple-response questions, scaled score from 100 to 1,000
           - The certification is valid for 12 months
     note: >-
-      Anthropic updates the CCAR-P exam content on 7 December 2026. The course
-      is reviewed against the new exam guide before any delivery after that date.
+      The current CCAR-P exam guide (version 1.1) has applied since 7 December
+      2026. The course is reviewed against it before each delivery.
 
   - type: faq.html
     section_id: faq

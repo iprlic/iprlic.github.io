@@ -3,7 +3,7 @@ layout: home
 permalink: /hr/edukacija/claude-certifikacije-promjene/
 lang: hr
 ref: training-claude-certification-changes
-last_updated: 2026-11-20
+last_updated: 2026-12-30
 sticky_cta:
   label: Dogovorite poziv
   url: https://calendly.com/prlic/15min
@@ -61,10 +61,9 @@ sections:
     columns:
       - title: Pripremate se za ispit
         text: >-
-          Preuzmite vodič za ispit koji će vrijediti na dan vašeg ispita i
-          učite prema njemu, a ne prema starim bilješkama. Ako polažete
-          CCAO-F, CCDV-F ili CCAR-P, provjerite je li vaš termin prije ili
-          poslije 7. prosinca 2026. Zatim se provjerite na
+          Preuzmite aktualni vodič za ispit i učite prema njemu, a ne prema
+          starim bilješkama. Za CCAO-F, CCDV-F i CCAR-P to je verzija 1.1,
+          koja vrijedi od 7. prosinca 2026. Zatim se provjerite na
           [besplatnim probnim pitanjima na CertDrillu](https://certdrill.io/exams/) i pročitajte
           [Claude pojmove koji se često brkaju](/hr/edukacija/claude-pojmovi/).
       - title: Planirate certifikaciju za tim
@@ -81,14 +80,14 @@ sections:
     background_style: bg-subtle
     title: Pitanja o promjenama
     items:
-      - q: Što se mijenja na Claude ispitima 7. prosinca 2026.?
+      - q: Što se promijenilo na Claude ispitima 7. prosinca 2026.?
         a: >-
           Associate – Foundations, Developer – Foundations i Architect –
-          Professional dobivaju nove vodiče (verzija 1.1). Svaki ispit ima 70
+          Professional dobili su nove vodiče (verzija 1.1). Svaki ispit ima 70
           pitanja, od kojih se 60 boduje, i dalje u 120 minuta. Domene za
           Associate pregrupirane su sa sedam na šest; druga dva ispita
-          zadržavaju domene s novim udjelima. Architect – Foundations se ne
-          mijenja.
+          zadržala su domene s novim udjelima. Architect – Foundations nije
+          se mijenjao.
 
       - q: Gdje se sada plaća Claude certifikacijski ispit?
         a: >-
